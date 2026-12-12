@@ -37,14 +37,14 @@
 
 // The number of sensor readings a day.
 // Modify this as required by the application.
-#define SENSOR_READINGS_PER_DAY 4
+#define SENSOR_READINGS_PER_DAY 3
 
 // Modify this according to the power requirements of the Analog sensor.
 // The FlexSense board supports an output voltage given by the enum FLEX_PowerOut.
-#define ANALOG_SENSOR_POWER_IN FLEX_POWER_OUT_24V
+#define ANALOG_SENSOR_POWER_IN FLEX_POWER_OUT_5V
 
 // Modify this delay to save power based on the sensor stabilisation time
-#define DELAY_SENSOR_STABILISE_MS 1500
+#define DELAY_SENSOR_STABILISE_MS 5000
 
 static uint32_t MeasureAnalogInput(void) {
   uint32_t SensorReading = UINT32_MAX;
